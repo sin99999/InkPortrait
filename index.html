@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ja" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>縁側</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600&family=Zen+Kaku+Gothic+New:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=9">
+</head>
+<body class="top">
+  <a class="skip" href="#scene">庭の絵へ移動</a>
+  <header class="bar">
+    <div class="name">
+      <h1>縁側</h1>
+      <p>朝は、縁側から穏やかな庭を見ている絵です。夜は、同じ縁側から月見をしている絵です。</p>
+    </div>
+    <button type="button" class="theme" id="theme" aria-pressed="false">月見</button>
+  </header>
+  <figure class="hero" id="scene">
+    <img class="scene-morning" src="assets/morning.jpg" width="1280" height="720" alt="眼鏡をかけ、髪を結んだ人が、縁側から朝もやの苔と石と竹林を見ているカラーの絵">
+    <img class="scene-moon" src="assets/moon.jpg" width="1280" height="720" alt="眼鏡をかけ、髪を結んだ人が、縁側から月明かりの庭と竹林を見ているカラーの絵" aria-hidden="true">
+    <div class="fireflies" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </figure>
+  <nav class="dock" aria-label="ページ">
+    <a href="repos.html">リポジトリ</a>
+    <a href="works/index.html">リポジトリの説明</a>
+    <a href="column/index.html">読み物</a>
+  </nav>
+  <script src="main.js"></script>
+</body>
+</html>
