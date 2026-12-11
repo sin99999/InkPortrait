@@ -266,6 +266,11 @@ body.doc a {
   color: var(--accent);
 }
 
+body.doc a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
 body.doc {
   max-width: 64rem;
   padding: 1.25rem 1.25rem 3rem;
@@ -279,6 +284,53 @@ body.doc h1 {
   font-size: clamp(2rem, 5vw, 2.75rem);
   line-height: 1.15;
   text-wrap: balance;
+}
+
+body.doc h2 {
+  margin: 1.6rem 0 0.6rem;
+  max-width: 36rem;
+  font-size: 1.35rem;
+  font-weight: 500;
+  line-height: 1.35;
+  scroll-margin-top: 0.75rem;
+  text-wrap: balance;
+}
+
+body.doc h3 {
+  margin: 1.25rem 0 0.35rem;
+  max-width: 36rem;
+  font-size: 1.15rem;
+  font-weight: 500;
+  line-height: 1.35;
+  scroll-margin-top: 0.75rem;
+  text-wrap: balance;
+}
+
+body.doc .yomi {
+  margin-left: 0.55rem;
+  color: var(--ink-600);
+  font-size: 0.8rem;
+  font-weight: 400;
+}
+
+body.doc .kana {
+  margin: 0.85rem 0 0.25rem;
+  color: var(--ink-600);
+  font-size: 0.875rem;
+}
+
+body.doc ul.jumps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.85rem;
+  max-width: 40rem;
+  margin: 0 0 0.35rem;
+  padding-inline-start: 0;
+  list-style: none;
+}
+
+body.doc ul.jumps li {
+  margin: 0;
 }
 
 body.doc p,
