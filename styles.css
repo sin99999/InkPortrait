@@ -199,8 +199,7 @@ html[data-theme="light"] .morning-air {
   );
   background-size: 100% 160%;
   mix-blend-mode: screen;
-  transform-origin: 70% 0;
-  animation: rays-lean 16s ease-in-out infinite alternate;
+  opacity: 0.85;
   -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.72) 38%, transparent 78%);
   mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.72) 38%, transparent 78%);
 }
@@ -216,43 +215,17 @@ html[data-theme="light"] .morning-air {
   background-size: 180% 100%;
   filter: blur(16px);
   mix-blend-mode: normal;
-  animation-name: mist-flow;
-  animation-timing-function: ease-in-out;
-  animation-iteration-count: infinite;
-  animation-direction: alternate;
 }
 
 .mist-near {
   bottom: 6%;
   height: 30%;
-  animation-duration: 36s;
 }
 
 .mist-far {
   bottom: 18%;
   height: 24%;
   opacity: 0.8;
-  animation-duration: 54s;
-  animation-delay: -18s;
-}
-
-@keyframes rays-lean {
-  from {
-    transform: rotate(-4deg);
-    background-position: 0 0;
-    opacity: 0.72;
-  }
-
-  to {
-    transform: rotate(3deg);
-    background-position: 0 28%;
-    opacity: 1;
-  }
-}
-
-@keyframes mist-flow {
-  from { background-position: 0% 0; }
-  to { background-position: 100% 0; }
 }
 
 .fireflies span {
