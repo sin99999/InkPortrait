@@ -316,10 +316,35 @@ html[data-theme="light"] .morning-air {
   70% { opacity: 0.4; }
 }
 
-@media (max-width: 40rem) {
+@media (max-width: 40rem) and (orientation: portrait) {
+  body.top {
+    padding-top: env(safe-area-inset-top);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+
+  .bar {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  .name p {
+    overflow-wrap: anywhere;
+  }
+
   .hero img {
-    object-fit: contain;
-    object-position: center;
+    object-fit: cover;
+    object-position: 24% 38%;
+  }
+
+  .rays {
+    left: 8%;
+    width: 110%;
+  }
+
+  .mist {
+    left: 34%;
+    width: 78%;
   }
 
   .dock {
