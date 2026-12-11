@@ -170,64 +170,6 @@ html[data-theme="dark"] .fireflies {
   opacity: 1;
 }
 
-.morning-air {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-  opacity: 0;
-  transition: opacity 300ms cubic-bezier(0.2, 0, 0, 1);
-}
-
-html[data-theme="light"] .morning-air {
-  opacity: 1;
-}
-
-.rays {
-  position: absolute;
-  top: -22%;
-  left: 36%;
-  width: 84%;
-  height: 108%;
-  background: repeating-linear-gradient(
-    102deg,
-    transparent 0 34px,
-    rgba(255, 248, 220, 0.08) 40px,
-    rgba(255, 232, 170, 0.55) 48px,
-    rgba(255, 220, 140, 0.22) 56px,
-    transparent 72px
-  );
-  background-size: 100% 160%;
-  mix-blend-mode: screen;
-  opacity: 0.85;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.72) 38%, transparent 78%);
-  mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.72) 38%, transparent 78%);
-}
-
-.mist {
-  position: absolute;
-  left: 42%;
-  width: 70%;
-  background:
-    radial-gradient(ellipse 30% 70% at 18% 62%, rgba(255, 252, 244, 0.62), transparent 70%),
-    radial-gradient(ellipse 36% 80% at 52% 58%, rgba(236, 242, 220, 0.55), transparent 68%),
-    radial-gradient(ellipse 28% 64% at 84% 52%, rgba(255, 248, 236, 0.48), transparent 66%);
-  background-size: 180% 100%;
-  filter: blur(16px);
-  mix-blend-mode: normal;
-}
-
-.mist-near {
-  bottom: 6%;
-  height: 30%;
-}
-
-.mist-far {
-  bottom: 18%;
-  height: 24%;
-  opacity: 0.8;
-}
-
 .fireflies span {
   position: absolute;
   inset: 0;
@@ -308,16 +250,6 @@ html[data-theme="light"] .morning-air {
   .hero img {
     object-fit: cover;
     object-position: 24% 38%;
-  }
-
-  .rays {
-    left: 8%;
-    width: 110%;
-  }
-
-  .mist {
-    left: 34%;
-    width: 78%;
   }
 
   .dock {
