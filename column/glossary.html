@@ -10,7 +10,7 @@
   <p class="back"><a href="index.html">読み物へ戻る</a></p>
   <main>
     <h1>用語集</h1>
-    <p>このページはAIに頼み、変更を残し、画面を作るときに出る言葉を集めたものです。</p>
+    <p>このページはAIに頼み、変更を残し、画面とファイルを作るときに出る言葉を集めたものです。</p>
     <p>一つの言葉は一つの分類にだけ置きます。五十音の一覧と、アルファベットの一覧はその場所へ飛びます。</p>
     <nav id="lookup" aria-label="分類">
       <p class="kana">分類</p>
@@ -19,6 +19,7 @@
         <li><a href="#cat-git">変更を残すとき</a></li>
         <li><a href="#cat-web">画面とサーバー</a></li>
         <li><a href="#cat-make">作って公開するとき</a></li>
+        <li><a href="#cat-ext">ファイルの拡張子</a></li>
       </ul>
     </nav>
     <nav aria-label="五十音">
@@ -34,7 +35,10 @@
         <li><a href="#html">HTML</a></li>
         <li><a href="#http">HTTP</a></li>
         <li><a href="#https">HTTPS</a></li>
+        <li><a href="#ext-xml">.xml</a></li>
         <li><a href="#api">API</a></li>
+        <li><a href="#mcp">MCP</a></li>
+        <li><a href="#ext-md">.md</a></li>
         <li><a href="#endpoint">エンドポイント</a></li>
         <li><a href="#oss">オープンソース</a></li>
         <li><a href="#origin">オリジン</a></li>
@@ -42,6 +46,7 @@
       </ul>
       <p class="kana">か</p>
 <ul class="jumps">
+        <li><a href="#ext">拡張子</a></li>
         <li><a href="#env">環境変数</a></li>
         <li><a href="#cache">キャッシュ</a></li>
         <li><a href="#client">クライアント</a></li>
@@ -61,6 +66,7 @@
         <li><a href="#serverside">サーバーサイド</a></li>
         <li><a href="#ci">CI</a></li>
         <li><a href="#css">CSS</a></li>
+        <li><a href="#ext-csv">.csv</a></li>
         <li><a href="#system-prompt">システムプロンプト</a></li>
         <li><a href="#spec">仕様</a></li>
         <li><a href="#suiron">推論</a></li>
@@ -78,6 +84,7 @@
         <li><a href="#tag">タグ</a></li>
         <li><a href="#checkout">チェックアウト</a></li>
         <li><a href="#tool">ツール</a></li>
+        <li><a href="#ext-txt">.txt</a></li>
         <li><a href="#test">テスト</a></li>
         <li><a href="#token">トークン</a></li>
         <li><a href="#diff">ディフ</a></li>
@@ -102,11 +109,15 @@
         <li><a href="#bug">バグ</a></li>
         <li><a href="#version">バージョン</a></li>
         <li><a href="#backend">バックエンド</a></li>
+        <li><a href="#ext-bat">.bat</a></li>
         <li><a href="#build">ビルド</a></li>
         <li><a href="#browser">ブラウザ</a></li>
         <li><a href="#branch">ブランチ</a></li>
+        <li><a href="#ext-py">.py</a></li>
         <li><a href="#path">パス</a></li>
         <li><a href="#package">パッケージ</a></li>
+        <li><a href="#ext-ps1">.ps1</a></li>
+        <li><a href="#ext-png">.png</a></li>
         <li><a href="#push">プッシュ</a></li>
         <li><a href="#pull">プル</a></li>
         <li><a href="#pr">プルリクエスト</a></li>
@@ -145,11 +156,24 @@
         <li><a href="#local-model">ローカルモデル</a></li>
         <li><a href="#log">ログ</a></li>
       </ul>
+      <p class="kana">わ</p>
+<ul class="jumps">
+        <li><a href="#ext-yml">.yml</a></li>
+      </ul>
     </nav>
     <nav aria-label="アルファベット">
       <p class="kana">アルファベット</p>
 <ul class="jumps">
+        <li><a href="#ext-bat">.bat</a></li>
+        <li><a href="#ext-csv">.csv</a></li>
         <li><a href="#gitignore">.gitignore</a></li>
+        <li><a href="#ext-md">.md</a></li>
+        <li><a href="#ext-png">.png</a></li>
+        <li><a href="#ext-ps1">.ps1</a></li>
+        <li><a href="#ext-py">.py</a></li>
+        <li><a href="#ext-txt">.txt</a></li>
+        <li><a href="#ext-xml">.xml</a></li>
+        <li><a href="#ext-yml">.yml</a></li>
         <li><a href="#api">API</a></li>
         <li><a href="#backend">backend</a></li>
         <li><a href="#branch">branch</a></li>
@@ -169,6 +193,7 @@
         <li><a href="#javascript">JavaScript</a></li>
         <li><a href="#json">JSON</a></li>
         <li><a href="#loop">loop</a></li>
+        <li><a href="#mcp">MCP</a></li>
         <li><a href="#merge">merge</a></li>
         <li><a href="#prompt">prompt</a></li>
         <li><a href="#push">push</a></li>
@@ -186,6 +211,8 @@
     <p>埋め込みは文章を、意味が近いもの同士が近い数字の列になるように変換したものです。検索はその数字の近さで、関係する文を選びます。</p>
     <h3 id="agent">エージェント</h3>
     <p>エージェントはモデルが道具を使い、結果を見て、次の一手を自分で選ぶ動きです。</p>
+    <h3 id="mcp">MCP<span class="yomi">エムシーピー</span></h3>
+    <p>MCPはモデルが外の道具と話すときの取り決めです。モデルは検索や別のサービスの操作をこの取り決めを通して呼びます。</p>
     <h3 id="ondo">温度</h3>
     <p>温度はモデルが次の言葉を選ぶときのばらつきです。温度が低いとき、モデルは似た答えを返しやすくなります。</p>
     <h3 id="context">コンテキスト<span class="yomi">context</span></h3>
@@ -287,7 +314,7 @@
     <h2 id="cat-web">画面とサーバー</h2>
     <p>この分類は人が見る画面と、画面の向こうで動く処理の言葉です。</p>
     <h3 id="html">HTML<span class="yomi">エイチティーエムエル</span></h3>
-    <p>HTMLはページの骨組みを書く言語です。</p>
+    <p>HTMLはページの骨組みを書く言語です。ファイル名は.htmlで終わります。</p>
     <h3 id="http">HTTP<span class="yomi">エイチティーティーピー</span></h3>
     <p>HTTPはブラウザとサーバーが話す手順です。</p>
     <h3 id="https">HTTPS<span class="yomi">エイチティーティーピーエス</span></h3>
@@ -305,13 +332,13 @@
     <h3 id="serverside">サーバーサイド<span class="yomi">server-side</span></h3>
     <p>サーバーサイドはプログラムがサーバーの上で動く側です。使う人の端末はその処理の結果だけを画面で受け取ります。</p>
     <h3 id="css">CSS<span class="yomi">シーエスエス</span></h3>
-    <p>CSSはページの見た目を書く言語です。</p>
+    <p>CSSはページの見た目を書く言語です。ファイル名は.cssで終わります。</p>
     <h3 id="static-site">静的サイト</h3>
     <p>静的サイトはサーバーがあらかじめ置いたファイルをそのまま返すサイトです。</p>
     <h3 id="javascript">JavaScript<span class="yomi">ジャバスクリプト</span></h3>
-    <p>JavaScriptはページの中の動きを書く言語です。</p>
+    <p>JavaScriptはページの中の動きを書く言語です。ファイル名は.jsで終わります。</p>
     <h3 id="json">JSON<span class="yomi">ジェイソン</span></h3>
-    <p>JSONは名前と値をプログラムが読みやすい形で並べた書き方です。</p>
+    <p>JSONは名前と値をプログラムが読みやすい形で並べた書き方です。ファイル名は.jsonで終わります。</p>
     <h3 id="database">データベース</h3>
     <p>データベースはデータを決まった形でしまっておく仕組みです。</p>
     <h3 id="domain">ドメイン</h3>
@@ -377,13 +404,35 @@
     <h3 id="package">パッケージ</h3>
     <p>パッケージは必要なプログラムを配れる形にまとめたものです。</p>
     <h3 id="markdown">マークダウン</h3>
-    <p>マークダウンは見出しと箇条書きを簡単な記号で書く書き方です。</p>
+    <p>マークダウンは見出しと箇条書きを簡単な記号で書く書き方です。ファイル名は.mdで終わります。</p>
     <h3 id="library">ライブラリ</h3>
     <p>ライブラリは自分のプログラムから呼ぶ、出来合いの機能の集まりです。</p>
     <h3 id="refactor">リファクタリング</h3>
     <p>リファクタリングは動きを変えずに、中の書き方を整理する作業です。</p>
     <h3 id="log">ログ</h3>
     <p>ログはプログラムが残す、動いた記録です。</p>
+    <h2 id="cat-ext">ファイルの拡張子</h2>
+    <p>この分類はファイル名の終わりが示す、ファイルの種類の言葉です。</p>
+    <h3 id="ext-xml">.xml<span class="yomi">エックスエムエル</span></h3>
+    <p>.xmlは項目の名前を付けて、中にさらに項目を入れたファイルの名前の終わりです。</p>
+    <h3 id="ext-md">.md<span class="yomi">エムディー</span></h3>
+    <p>.mdはマークダウンで書いた文章のファイルの名前の終わりです。</p>
+    <h3 id="ext">拡張子</h3>
+    <p>拡張子はファイル名のピリオドのあとにつく、種類の印です。.mdや.txtはその印の例です。</p>
+    <h3 id="ext-csv">.csv<span class="yomi">シーエスブイ</span></h3>
+    <p>.csvは表の一行をカンマで区切って並べたファイルの名前の終わりです。</p>
+    <h3 id="ext-txt">.txt<span class="yomi">テキスト</span></h3>
+    <p>.txtは飾りの記号を入れない文章のファイルの名前の終わりです。</p>
+    <h3 id="ext-bat">.bat<span class="yomi">バット</span></h3>
+    <p>.batは命令を上から順に書いたファイルの名前の終わりです。Windowsはこの終わりのファイルを手順として実行します。</p>
+    <h3 id="ext-py">.py<span class="yomi">パイ</span></h3>
+    <p>.pyはPythonというプログラム言語で書いたファイルの名前の終わりです。</p>
+    <h3 id="ext-ps1">.ps1<span class="yomi">ピーエスワン</span></h3>
+    <p>.ps1はWindowsのPowerShellで書いた命令の並びのファイルの名前の終わりです。</p>
+    <h3 id="ext-png">.png<span class="yomi">ピーエヌジー</span></h3>
+    <p>.pngは絵を保存するファイルの名前の終わりです。</p>
+    <h3 id="ext-yml">.yml<span class="yomi">ヤムル</span></h3>
+    <p>.ymlは設定の項目を字下げで書いたファイルの名前の終わりです。同じ種類の終わりに.yamlもあります。</p>
     <p><a href="#lookup">一覧へ戻る</a></p>
   </main>
   <script src="../main.js"></script>
